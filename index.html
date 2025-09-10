@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Contact form</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  </style>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="container">
+    <form class="fomulario">
+      <h1>Contact Us</h1>
+      <div class="grid">
+        <div class="input-wrapper">
+          <label for="nome"> First Name <span>*</span></label>
+          <input id="nome" name="nome" required type="text">
+        </div>
+        <div class="input-wrapper">
+          <label for="sobrenome"> Last Name <span>*</span></label>
+          <input id="sobrenome" required name="sobrenome" type="text">
+        </div>
+
+      </div>
+      <div class="input-wrapper">
+        <label for="email">Email Address <span>*</span></label>
+        <input type="email" name="email" id="email">
+      </div>
+      <p>Query Type</p>
+      <div class="grid-2">
+        <div class="input-radio">
+
+          <input type="radio" name="tipo" id="general" value="General Enquiry">
+          <label for="general">General Enquiry</label>
+        </div>
+        <div class="input-radio">
+
+          <input type="radio" name="tipo" id="supprt" value="Support Request">
+          <label for="supprt"> Support Request</label>
+        </div>
+
+      </div>
+      <div class="input-wrapper">
+
+        <label for="mensagem">Message <span>*</span> </label>
+        <textarea rows="5" name="mensagem" id="mensagem"></textarea>
+      </div>
+      <div class="checkbox">
+        <input type="checkbox" name="aceito" id="">
+        <label for="">I consent to being contacted by the team</label>
+      </div>
+      <div class="butao">
+        <input type="submit" value="Submit">
+      </div>
+    </form>
+
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Your Name Here</a>.
+  </div>
+</body>
+
+</html>

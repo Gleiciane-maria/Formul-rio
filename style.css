@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: karla;
+    background-color: hsl(186, 15%, 59%);
+}
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+.fomulario {
+    margin-top: 80px;
+    background-color: aliceblue;
+    padding: 2rem;
+    border-radius: 1rem;
+    h1 {
+        margin-bottom: 1rem;
+    }
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.625rem;
+}
+.grid-2 {
+    display: grid;
+    gap: 0.625rem;
+    grid-template-columns: 1fr 1fr;
+    margin-bottom: 1rem;
+    margin-top: 10px;
+    .input-radio {
+        background-color: rgb(240, 248, 255);
+        padding: 10px 10px;
+        border: 1px solid hsl(150, 3%, 62%);
+        border-radius: 5px;
+    }
+}
+
+.input-wrapper {
+    margin-bottom: 1rem;
+    label {
+        display: block;
+        margin-bottom: 2px;
+    }
+    input,
+    textarea {
+        padding: 10px 10px;
+        background-color: aliceblue;
+        width: 100%;
+        border: 1px solid hsl(150, 3%, 62%);
+        border-radius: 5px;
+    }
+}
+
+.checkbox {
+    display: flex;
+    gap: 0.625rem; 
+}
+.butao input {
+    margin-top: 2rem;
+    width: 100%;
+    display: block;
+    padding: 1rem;
+    background-color: hsl(169, 82%, 27%);
+    color: white;
+    border: none;
+    border-radius: 0.3125rem;
+}
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+}
